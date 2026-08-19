@@ -5,6 +5,10 @@
     "dist"
   ],
   "version": "0.0.19",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tscircuit/fake-freerouting"
+  },
   "type": "module",
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
